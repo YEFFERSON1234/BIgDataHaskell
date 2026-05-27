@@ -1,0 +1,38 @@
+# Stack / Haskell
+.stack-work/
+*.hi
+*.o
+*.a
+*.exe
+*.dll
+*.so
+*.dyn_hi
+*.dyn_o
+*.cabal
+cabal.project.local
+*.lock
+
+# Archivos locales de salida
+resultados.txt
+*.log
+*.tmp
+
+# Directorios de instalación
+.install/
+
+# Archivos generados por GHC
+*.p_o
+*.p_hi
+*_stub.h
+*.hp
+*.eventlog
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+Thumbs.db
+.DS_Store

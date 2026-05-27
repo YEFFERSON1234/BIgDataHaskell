@@ -1,0 +1,44 @@
+﻿name:                recomendarCora
+version:             0.1.0.0
+github:              "tu-usuario/recomendarCora"
+license:             BSD-3-Clause
+author:              "Tu nombre"
+maintainer:          "tu@email.com"
+copyright:           "2026"
+
+extra-source-files:
+- README.md
+
+description:         Recomendación de papers con CORA y MapReduce
+
+dependencies:
+- base >= 4.7 && <5
+- cassava
+- parallel
+- containers
+- vector
+- bytestring
+- deepseq
+
+library:
+  source-dirs: src
+  exposed-modules:
+    - Tipos
+    - Core
+    - Datos
+    - Recomendador
+    - Parser
+
+executables:
+  recomendarCora:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - recomendarCora
+
+default-extensions:
+- OverloadedStrings
